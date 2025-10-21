@@ -1,0 +1,2 @@
+SUCCESS # Letrehozas
+FAIL # Nem lo mivel hibas volt az elso probalkozas

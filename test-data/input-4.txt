@@ -1,0 +1,3 @@
+# Ha az egyik tar hibas
+GT4500,10,1.0,10,0
+TORPEDO,SINGLE # Nem probalja a masikat
